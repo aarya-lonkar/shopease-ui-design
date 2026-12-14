@@ -11,8 +11,8 @@ A desktop e-commerce website UI designed in Figma. Built to practice design syst
 - Product listing: filters sidebar, sort, 3-column product grid
 
 ## Screenshots
-![Home](home.png)
-![Product listing](product-listing.png)
+![Home](Home.png)
+![Product listing](Product%20listing.png)
 
 ## Design system
 - **Font:** Inter
